@@ -64,13 +64,20 @@ def render_xray_chart(report: XRayReport, out_path: Path) -> Path:
     ax1.annotate(
         f"L{report.cancel_layer} Cancel-Spike\n||{report.cancel_ffn_norm:.0f}||",
         xy=(report.cancel_layer, report.cancel_ffn_norm),
-        xytext=(max(0, report.cancel_layer - 8.5), report.cancel_ffn_norm * 0.86),
+        xytext=(max(0, report.cancel_layer - 6.8), report.cancel_ffn_norm * 0.68),
         color=rose,
         fontsize=9.2,
         fontweight="bold",
         arrowprops={"arrowstyle": "->", "color": rose, "lw": 1.2},
     )
-    leg1 = ax1.legend(loc="upper center", facecolor="#0f172a", edgecolor="#334155", labelcolor=text_col, fontsize=8.8)
+    leg1 = ax1.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.46, 0.98),
+        facecolor="#0f172a",
+        edgecolor="#334155",
+        labelcolor=text_col,
+        fontsize=8.8,
+    )
     leg1.get_frame().set_alpha(0.92)
 
     rel_colors = [rose if i == report.cancel_layer else "#38bdf8" for i in xs]
