@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-sink-xray"
+version = "0.1.0"
+description = "White-box Transformer attention sink & massive activation dual-tower X-Ray probe"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "SiliconProbe Lab", email = "fanmo2004@outlook.com"}]
+keywords = ["llm", "mechanistic-interpretability", "attention-sink", "pytorch", "xray"]
+
+[project.scripts]
+llm-sink-xray = "llm_sink_xray.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
