@@ -9,8 +9,12 @@ description = "White-box Transformer attention sink & massive activation dual-to
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
-authors = [{name = "SiliconProbe Lab", email = "fanmo2004@outlook.com"}]
+authors = [{name = "PhysMat Lab", email = "hello@physmatlab.com"}]
 keywords = ["llm", "mechanistic-interpretability", "attention-sink", "pytorch", "xray"]
+
+[project.urls]
+Homepage = "https://physmatlab.com/"
+Repository = "https://github.com/physmat-lab/llm-sink-xray"
 
 [project.scripts]
 llm-sink-xray = "llm_sink_xray.cli:main"
