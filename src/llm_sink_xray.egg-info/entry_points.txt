@@ -1,0 +1,2 @@
+[console_scripts]
+llm-sink-xray = llm_sink_xray.cli:main
