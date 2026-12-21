@@ -100,7 +100,7 @@ def render_xray_chart(report: XRayReport, out_path: Path) -> Path:
     fig.text(
         0.985,
         0.012,
-        "SiliconProbe Lab · llm-sink-xray (MIT)",
+        "PhysMat Lab · llm-sink-xray (MIT)",
         ha="right",
         color="#64748b",
         fontsize=8.5,
