@@ -1,35 +1,23 @@
+<div align="center">
+
 # llm-sink-xray
 
-Lightweight mechanistic interpretability probe that exposes the **Attention Sink Dual-Tower** inside open-source Transformers:
+**White-Box Attention Sink & Massive Activation Diagnostic Probe for Open-Weights Transformers**
 
-1. **Early-layer spike (e.g., L3)** — a single FFN neuron injects a massive norm beacon at Token `#0` so idle attention heads can dump unused Softmax probability mass.
-2. **Late-layer cancellation (e.g., L31)** — an equal-and-opposite pulse cancels the beacon before the unembedding head, causing `||FFN|| / ||Residual||` to jump `~10x–20x` while L3 sits at `~1.0x`.
-3. **Token `#1` cliff drop** — just one left neighbor shuts off the SwiGLU gate completely via RoPE phase shift.
+[![PyTorch](https://img.shields.io/badge/PyTorch-White--Box_Probe-0E0E0E?style=for-the-badge&logo=pytorch&logoColor=5EEAD4)](https://physmatlab.com/blog.html)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0E0E0E?style=for-the-badge&logoColor=FAFAFA)](./LICENSE)
 
-## Quick Start
+</div>
 
-```bash
-pip install -e .
+## Overview
 
-# Instant 1-second empirical reference X-Ray chart (no weight download)
-llm-sink-xray --demo --out results/
+Lightweight diagnostic toolkit for measuring attention sinks, massive residual spikes, and head-level NLL sensitivity on open-weight transformer checkpoints.
 
-# Run live hooks on any open-source HuggingFace CausalLM
-llm-sink-xray --model Qwen/Qwen2.5-3B --prompt "The capital of France is" --out results/
-```
-
-## Live Showcase & Licensing
-
-- **Empirical Lab Portal & 4K Benchmarks**: https://physmatlab.com/
-- **Commercial Licensing & Custom GPU / Optics / AI Optimization**: `licensing@physmatlab.com`
-
-## License
-
-MIT — PhysMat Lab (`hello@physmatlab.com`)
 ---
 
-## Hosted Zero-Login MCP, Base Mainnet x402 & PhysMat Lab Commercial Suite
+### Part of the PhysMat Lab Open-Core Ecosystem
 
-- **Remote MCP Gateway (Zero Login Free Tier)**: `https://api.physmatlab.com/mcp` — [Live Sandbox & Setup](https://physmatlab.com/mcp.html?utm_source=github&utm_medium=readme&utm_campaign=llm-sink-xray)
-- **Official Base Mainnet x402 Signal Mesh**: [`https://api.physmatlab.com/.well-known/x402.json`](https://api.physmatlab.com/.well-known/x402.json) (PayAI gasless EIP-3009 USDC, `.05–.25/call` + 5 free live samples)
-- **Commercial Licensing & Custom Pipelines**: [Pricing ($19–,500)](https://physmatlab.com/pricing.html?utm_source=github&utm_medium=readme&utm_campaign=llm-sink-xray) · [Enterprise NDA & 4-Modality Data](https://physmatlab.com/enterprise.html?utm_source=github&utm_medium=readme&utm_campaign=llm-sink-xray)
+- **Interactive Web Sandbox**: [Read PhysMat Lab Engineering Reports](https://physmatlab.com/blog.html)
+- **Zero-Login 17-Tool MCP**: `https://api.physmatlab.com/mcp` ([Setup Guide](https://physmatlab.com/mcp.html))
+- **Engineering Benchmarks & Journal**: [physmatlab.com/blog.html](https://physmatlab.com/blog.html)
+- **Support & Commercial Licensing**: `hello@physmatlab.com` · `licensing@physmatlab.com`
